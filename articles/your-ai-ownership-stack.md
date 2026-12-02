@@ -63,7 +63,7 @@ Most organizations are learning how to do this. [International Data Corporation 
 
 The questions to ask: If this agent does something harmful tomorrow, who owns the outcome? Do they have the facts to decide what to do next?
 
-## Agent Governance
+## The Ownership Gap
 
 The ownership gap used to live between teams. Now it lives between teams and between agents. An agent hands a task to another agent, that one calls a third, and the three may belong to three different teams. This gap is starting to show up inside teams too, creating silos as individuals work with agents and collaborate less with their own teammates. Most of our governance controls, like service ownership, decision logs, security reviews, and compliance guidelines, were designed for human-centric systems. We don't need to invent a new governance process. We just need to apply them to agents, and that's what my next article covers.
 
